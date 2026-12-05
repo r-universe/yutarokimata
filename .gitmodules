@@ -1,5 +1,7 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/yutarokimata/yutarokimata.r-universe.dev
 	branch = HEAD
+[submodule "jwdid"]
+	path = jwdid
+	url = https://github.com/YutaroKimata/jwdid.R
