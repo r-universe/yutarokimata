@@ -1,0 +1,10 @@
+{
+  "id": 189253220,
+  "created_at": "2026-12-05T05:22:06.000Z",
+  "repository_selection": "selected",
+  "permissions": {
+    "metadata": "read",
+    "statuses": "write"
+  },
+  "repositories": ["jwdid.R", "YutaroKimata.r-universe.dev"]
+}
